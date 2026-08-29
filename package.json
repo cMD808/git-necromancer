@@ -1,0 +1,32 @@
+{
+  "name": "git-necromancer",
+  "version": "1.0.0",
+  "description": "Resurrect the knowledge of departed developers. Understand WHY your code exists.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "lint": "eslint src/",
+    "test": "jest"
+  },
+  "keywords": [
+    "github",
+    "onboarding",
+    "code-history",
+    "developer-knowledge",
+    "git",
+    "necro"
+  ],
+  "author": "Git-Necromancer",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "typescript": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "eslint": "^8.0.0"
+  }
+}
