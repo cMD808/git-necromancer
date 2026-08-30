@@ -142,6 +142,7 @@ Knowledge Base → Searchable repo-based documentation
 git-necromancer/
 ├── src/
 │   ├── index.ts          # Main entry point
+│   ├── cli.ts            # CLI interface
 │   ├── github.ts         # GitHub API integration
 │   ├── git-ops.ts        # Local git operations
 │   ├── analyzer.ts       # AI analysis of code context

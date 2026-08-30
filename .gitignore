@@ -1,0 +1,7 @@
+# .gitignore
+node_modules/
+dist/
+knowledge-output/
+*.log
+.DS_Store
+.env
